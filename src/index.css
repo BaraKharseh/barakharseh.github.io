@@ -1,10 +1,15 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@theme {
+  --font-sans: "Inter", system-ui, sans-serif;
+}
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
   body {
     @apply font-sans antialiased;
   }
@@ -17,5 +22,13 @@
 
   .link-muted {
     @apply text-zinc-600 dark:text-zinc-400 hover:text-black dark:hover:text-white transition-colors;
+  }
+
+  .link-inline {
+    @apply text-black dark:text-white underline decoration-zinc-300 dark:decoration-zinc-700 underline-offset-4 hover:decoration-black dark:hover:decoration-white transition-colors;
+  }
+
+  .tech-tag {
+    @apply text-xs text-zinc-600 dark:text-zinc-400 bg-zinc-100 dark:bg-zinc-900 border border-zinc-200/80 dark:border-zinc-800 px-2 py-0.5 rounded;
   }
 }

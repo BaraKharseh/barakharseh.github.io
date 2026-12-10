@@ -1,3 +1,19 @@
-# Try it Out: https://barakharseh.github.io/
+# Bara Kharseh - Personal Website
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Live site: https://barakharseh.github.io/
+
+Built with React, Vite, and Tailwind CSS.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Build & Deploy
+
+```bash
+npm run build
+npm run deploy
+```

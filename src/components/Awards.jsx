@@ -1,5 +1,3 @@
-import React from "react";
-
 const awards = [
   {
     title: "Dorothy Helen McRobb Scholarship",
@@ -21,7 +19,10 @@ const awards = [
 
 const Awards = () => {
   return (
-    <section className="py-8 border-t border-zinc-200 dark:border-zinc-800">
+    <section
+      id="awards"
+      className="scroll-mt-20 py-8 border-t border-zinc-200 dark:border-zinc-800"
+    >
       <h2 className="section-label">Awards</h2>
       <ul className="space-y-4">
         {awards.map((award) => (

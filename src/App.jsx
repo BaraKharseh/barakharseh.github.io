@@ -5,6 +5,8 @@ import Footer from "./components/Footer";
 import Home from "./components/Home";
 import Navbar from "./components/Navbar";
 import Projects from "./components/Projects";
+import Research from "./components/Research";
+import Skills from "./components/Skills";
 
 const App = () => {
   return (
@@ -14,7 +16,9 @@ const App = () => {
         <Home />
         <About />
         <Experience />
+        <Research />
         <Projects />
+        <Skills />
         <Awards />
       </main>
       <Footer />
